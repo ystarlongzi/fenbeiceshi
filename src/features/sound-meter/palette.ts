@@ -10,7 +10,7 @@ export const noiseStops = soundBands.flatMap((band) =>
   })),
 );
 
-// 相邻分段共享边界；120+ 只有终点，不人为分配超出量程的色带宽度。
+// 相邻分段共享边界，超出显示上限的部分固定在终点。
 export const noiseGradient = `linear-gradient(90deg, ${noiseStops
   .map((stop) => `${stop.color} ${stop.position * 100}%`)
   .join(", ")})`;

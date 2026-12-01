@@ -14,8 +14,8 @@ export const DEFAULT_ESTIMATE: Readonly<EstimateModel> = Object.freeze({
   offset: 100,
 });
 export const NOISE_MIN = 0;
-export const NOISE_MAX = 120;
-export const NOISE_SCALE_TICKS = [0, 40, 70, 85, 100, 120] as const;
+export const NOISE_MAX = 150;
+export const NOISE_SCALE_TICKS = [0, 40, 70, 85, 100, 150] as const;
 
 export interface ReadingBasis {
   mode: "generic-estimate" | "manual-estimate" | "reference-estimate" | "relative";

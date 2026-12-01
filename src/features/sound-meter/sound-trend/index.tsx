@@ -11,7 +11,7 @@ const referenceLines = [
   { value: 70, label: "trendWarning", tone: "warning" },
   { value: 85, label: "trendDanger", tone: "danger" },
 ] as const;
-const yAxisTicks = [120, 90, 60, 30, 0] as const;
+const yAxisTicks = [150, 120, 90, 60, 30, 0] as const;
 
 export function SoundTrend({
   points,
@@ -84,6 +84,12 @@ export function SoundTrend({
                   ))}
                 </linearGradient>
               </defs>
+              <rect
+                className={styles.bands}
+                width="632"
+                height="118"
+                fill={`url(#${gradientId})`}
+              />
               {yAxisTicks.map((value) => (
                 <line
                   key={value}
@@ -97,9 +103,9 @@ export function SoundTrend({
               ))}
               {coordinates.length > 1 ? (
                 <path
+                  className={styles.area}
                   d={`${path} L${last?.x},118 L${coordinates[0].x},118 Z`}
                   fill={`url(#${gradientId})`}
-                  fillOpacity="0.12"
                 />
               ) : null}
               {referenceLines.map(({ value, tone }) => {

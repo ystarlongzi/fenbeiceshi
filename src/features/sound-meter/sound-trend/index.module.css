@@ -61,6 +61,14 @@
   height: 100%;
   overflow: visible;
 }
+.bands {
+  fill-opacity: 0.1;
+  filter: saturate(0.5);
+}
+.area {
+  fill-opacity: 0.02;
+  filter: saturate(0.5);
+}
 .yAxis,
 .xAxis {
   position: absolute;
@@ -143,7 +151,7 @@
     margin-top: 22px;
   }
   .chart {
-    --trend-height: 170px;
+    --trend-height: 190px;
     margin-top: 12px;
   }
   .empty {

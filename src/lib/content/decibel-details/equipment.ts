@@ -162,9 +162,9 @@ export const equipmentDetails: SoundDetailDefinition[] = [
           "手機顯示 120+，聲音就只有 120 分貝嗎？",
         ),
         answer: t(
-          "不是。120+ 是本站显示刻度的终点，不是对真实声音上限的判断。手机麦克风也有能力限制；需要测强声时，应使用合适的专业设备。",
-          "No. It is the end of this site’s display scale, not a limit on the real sound. Phone microphones also have limits. Measuring intense sound needs suitable professional equipment.",
-          "不是。120+ 是本站顯示刻度的終點，不是對真實聲音上限的判斷。手機麥克風也有能力限制；需要測強聲時，應使用合適的專業裝置。",
+          "120+ 表示 120 分贝及以上。手机麦克风也有能力限制；需要测强声时，应使用合适的专业设备。",
+          "120+ means 120 dB or above. Phone microphones also have limits. Measuring intense sound needs suitable professional equipment.",
+          "120+ 表示 120 分貝及以上。手機麥克風也有能力限制；需要測強聲時，應使用合適的專業裝置。",
         ),
       },
     ],

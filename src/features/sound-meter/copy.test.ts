@@ -24,8 +24,8 @@ test("七档统一使用已确认的中英文吵闹程度名称", () => {
   );
 });
 
-test("六个仪表刻度与同读数的记录标签共用名称，保留原刻度位置", () => {
-  assert.deepEqual(NOISE_SCALE_TICKS, [0, 40, 70, 85, 100, 120]);
+test("六个色带刻度与同读数的记录标签共用名称，终点扩展至 150", () => {
+  assert.deepEqual(NOISE_SCALE_TICKS, [0, 40, 70, 85, 100, 150]);
   for (const [locale, language] of [
     ["zh-CN", "zh"],
     ["en", "en"],

@@ -217,9 +217,9 @@ export const articles: SiteContent[] = [
         ),
         paragraphs: [
           t(
-            "本站默认通用模型为 generic-rms-v1：估算 dB = RMS dBFS + 100。例如原始 -40 dBFS 显示约 60 dB。100 是用于粗略显示的产品假设，不是设备灵敏度或通用声压换算常数，没有获得跨设备声学精度验证。仪表 0–120 的刻度也不代表经过验证的测量量程。",
-            "The default generic-rms-v1 model is estimated dB = RMS dBFS + 100: for example, -40 dBFS displays about 60 dB. The offset of 100 is a product assumption for rough display, not device sensitivity or a universal SPL conversion, and has no cross-device acoustic validation. The 0–120 dial is not a validated measurement range.",
-            "本站預設通用模型為 generic-rms-v1：估算 dB = RMS dBFS + 100。例如原始 -40 dBFS 顯示約 60 dB。100 是用於粗略顯示的產品假設，不是裝置靈敏度或通用聲壓換算常數，沒有獲得跨裝置聲學精度驗證。儀表 0–120 的刻度也不代表經過驗證的測量量程。",
+            "本站默认通用模型为 generic-rms-v1：估算 dB = RMS dBFS + 100。例如原始 -40 dBFS 显示约 60 dB。100 是用于粗略显示的产品假设，不是设备灵敏度或通用声压换算常数，没有获得跨设备声学精度验证。仪表 0–150 的刻度也不代表经过验证的测量量程。",
+            "The default generic-rms-v1 model is estimated dB = RMS dBFS + 100: for example, -40 dBFS displays about 60 dB. The offset of 100 is a product assumption for rough display, not device sensitivity or a universal SPL conversion, and has no cross-device acoustic validation. The 0–150 dial is not a validated measurement range.",
+            "本站預設通用模型為 generic-rms-v1：估算 dB = RMS dBFS + 100。例如原始 -40 dBFS 顯示約 60 dB。100 是用於粗略顯示的產品假設，不是裝置靈敏度或通用聲壓換算常數，沒有獲得跨裝置聲學精度驗證。儀表 0–150 的刻度也不代表經過驗證的測量量程。",
           ),
           t(
             "开启读数修正后，可在通用估算上实时加减 −50 至 +50 dB。例如原始 −40 dBFS 默认显示约 60 dB，修正 +5 后约为 65 dB。仪表、统计和趋势一起更新，报告保留修正值与模型。手动修正不是 dBA 或认证测量，历史参考校准记录仍按原口径显示。",

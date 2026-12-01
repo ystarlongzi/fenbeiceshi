@@ -113,15 +113,12 @@
 .ticks:not(:lang(zh)):not(:lang(en)) > span[data-edge="end"] .meaning {
   max-width: 7ch;
 }
-/* 窄工作区错开说明，保留数字位置；英文最长标签需要两行空间。 */
+/* 紧凑工作区将说明移至色带下方，让数字刻度保持同一行。 */
 @container (max-width: 27.5rem) {
-  .ticks > span[data-edge="end"] .meaning {
-    padding-top: calc(var(--font-size-caption) * 1.35 + 4px);
-  }
-  .ticks:not(:lang(zh)):not(:lang(en)) .meaning {
+  .ticks .meaning {
     display: none;
   }
-  .labels:not(:lang(zh)):not(:lang(en)) {
+  .labels {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px 16px;

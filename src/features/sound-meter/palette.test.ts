@@ -22,6 +22,8 @@ test("仪表、正文数字和记录标签按同一显示值归入七档", () =>
     [119.9, "intense"],
     [119.99, "extreme"],
     [120, "extreme"],
+    [130, "extreme"],
+    [150, "extreme"],
   ] as const;
   for (const [value, tone] of cases) {
     assert.equal(readingColor(value), `var(--noise-${tone})`);
@@ -60,11 +62,11 @@ test("待测、非法输入与输入下限不生成量级颜色，量程外保�
   assert.equal(recordBand(60, "relative"), null);
 });
 
-test("色带按真实分贝边界定位，120+ 仅占终点", () => {
-  const values = [0, 30, 30, 50, 50, 70, 70, 85, 85, 100, 100, 120, 120, 120];
+test("色带保留七档边界，120+ 占据 120–150 区间", () => {
+  const values = [0, 30, 30, 50, 50, 70, 70, 85, 85, 100, 100, 120, 120, 150];
   assert.deepEqual(
     noiseStops.map((stop) => stop.position),
-    values.map((value) => value / 120),
+    values.map((value) => value / 150),
   );
   assert.deepEqual(
     noiseStops.slice(-2).map((stop) => stop.color),
@@ -73,16 +75,20 @@ test("色带按真实分贝边界定位，120+ 仅占终点", () => {
   const offsets = [...noiseGradient.matchAll(/([\d.]+)%/g)].map((match) => Number(match[1]));
   assert.equal(offsets.length, values.length);
   for (const [i, value] of values.entries())
-    assert.ok(Math.abs(offsets[i] - (value / 120) * 100) < 0.001);
+    assert.ok(Math.abs(offsets[i] - (value / 150) * 100) < 0.001);
 });
 
-test("仪表和色带指示与显示读数同步，显示 120.0 时到达终点", () => {
-  assert.equal(readingPosition(29.99), 30 / 120);
-  assert.equal(readingPosition(69.99), 70 / 120);
-  assert.equal(readingPosition(119.99), 1);
-  assert.equal(readingPosition(119.9), 119.9 / 120);
+test("仪表和色带指示与显示读数同步，120 进入最高档，150 到达终点", () => {
+  assert.equal(readingPosition(29.99), 30 / 150);
+  assert.equal(readingPosition(69.99), 70 / 150);
+  assert.equal(readingPosition(119.99), 120 / 150);
+  assert.equal(readingPosition(119.9), 119.9 / 150);
+  assert.equal(readingPosition(149.9), 149.9 / 150);
+  assert.equal(readingPosition(149.99), 1);
+  assert.equal(readingPosition(150), 1);
+  assert.equal(readingPosition(160), 1);
   assert.equal(readingPosition(-5), 0);
-  assert.equal(readingPosition(130), 1);
+  assert.equal(readingPosition(130), 130 / 150);
   for (const value of [null, NaN, Infinity, -Infinity]) assert.equal(readingPosition(value), null);
   assert.equal(readingPosition(10, true), null);
 });
