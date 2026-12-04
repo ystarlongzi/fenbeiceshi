@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-04T10:15:00.576Z",
+  "results": [
+    {
+      "url": "https://fenbeiceshi.com/",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/",
+      "bytes": 130503,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "title": "在线分贝测试 - 免费分贝仪网页版，支持手机和电脑 | 分贝测试",
+      "canonical": "<link rel=\"canonical\" href=\"https://fenbeiceshi.com/\"/>",
+      "robots": ["<meta name=\"robots\" content=\"index, follow\"/>"],
+      "lang": "zh-CN"
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/decibel-chart/",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/knowledge/decibel-chart/",
+      "bytes": 161241,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "title": "分贝对照表：常见声音有多大？ - 分贝测试",
+      "canonical": "<link rel=\"canonical\" href=\"https://fenbeiceshi.com/knowledge/decibel-chart/\"/>",
+      "robots": ["<meta name=\"robots\" content=\"index, follow\"/>"],
+      "lang": "zh-CN"
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/",
+      "bytes": 161268,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "title": "分貝對照表：常見聲音有多大？ - 分貝測試",
+      "canonical": "<link rel=\"canonical\" href=\"https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/\"/>",
+      "robots": ["<meta name=\"robots\" content=\"index, follow\"/>"],
+      "lang": "zh-TW"
+    },
+    {
+      "url": "https://fenbeiceshi.com/robots.txt",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/robots.txt",
+      "bytes": 69,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "text": "User-Agent: *\nAllow: /\n\nSitemap: https://fenbeiceshi.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://fenbeiceshi.com/sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/sitemap.xml",
+      "bytes": 10386,
+      "headers": {
+        "content-type": "text/xml; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "sitemap": {
+        "count": 94,
+        "hasHome": true,
+        "hasChart": true,
+        "hasTraditionalChart": true,
+        "hasRecords": false
+      }
+    },
+    {
+      "url": "https://fenbeiceshi.com/_release.txt",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/_release.txt",
+      "bytes": 46,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "no-store",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "text": "e90a6fed573435b74ef7c47a87a0f2b04ce8727d-31-1\n"
+    },
+    {
+      "url": "https://fenbeiceshi.com/records/",
+      "status": 200,
+      "finalUrl": "https://fenbeiceshi.com/records/",
+      "bytes": 66013,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-cache",
+        "x-robots-tag": null,
+        "last-modified": "Tue, 01 Dec 2026 04:58:45 GMT"
+      },
+      "title": "本机测量记录：查看与导出报告 - 分贝测试",
+      "canonical": "<link rel=\"canonical\" href=\"https://fenbeiceshi.com/records/\"/>",
+      "robots": ["<meta name=\"robots\" content=\"noindex, follow\"/>"],
+      "lang": "zh-CN"
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "generatedAt": "2026-12-04T10:16:39.687Z",
+  "site": "https://fenbeiceshi.com/",
+  "source": "https://www.bing.com/webmasters/searchperf?siteUrl=https://fenbeiceshi.com/",
+  "collection": {
+    "method": "Bing UI transcription, including read-only DOM table extraction",
+    "rawCsvAvailable": false,
+    "downloadAttempt": "The supported browser download event timed out; this file is not a CSV export.",
+    "dataThrough": "2026-12-02",
+    "initialUnrefreshedDataThrough": "2026-12-01",
+    "refreshRevealedAdditionalData": true,
+    "filters": "All countries and devices; no additional page/query filters.",
+    "precisions": "K values remain rounded UI strings. Integer daily sums are derived from the displayed daily table. Average ranks are native report aggregates and have not been averaged from daily rows."
+  },
+  "windows": {
+    "previous": {
+      "start": "2026-11-19",
+      "end": "2026-11-25"
+    },
+    "current": {
+      "start": "2026-11-26",
+      "end": "2026-12-02"
+    }
+  },
+  "topAll": {
+    "previous": {
+      "impressionsDisplay": "5.6K",
+      "clicks": 65,
+      "ctrDisplay": "1.16%"
+    },
+    "current": {
+      "impressionsDisplay": "3.5K",
+      "impressionsDerivedFromDailyTable": 3531,
+      "clicks": 36,
+      "ctrDisplay": "1.02%"
+    }
+  },
+  "topWebAndChat": {
+    "previous": {
+      "impressionsDisplay": "5.6K",
+      "clicks": 65,
+      "ctrDisplay": "1.16%",
+      "averagePositionDisplay": "6.8"
+    },
+    "current": {
+      "impressionsDisplay": "3.5K",
+      "clicks": 36,
+      "ctrDisplay": "1.02%",
+      "averagePositionDisplay": "7.1"
+    }
+  },
+  "webQueries": [
+    {
+      "query": "分贝测试",
+      "previous": {
+        "impressionsDisplay": "1.1K",
+        "impressionsDerivedFromDailyTable": 1116,
+        "clicks": 11,
+        "ctr": "0.99%",
+        "averagePosition": 5.42
+      },
+      "current": {
+        "impressionsDisplay": "1.1K",
+        "impressionsDerivedFromDailyTable": 1102,
+        "clicks": 4,
+        "ctr": "0.36%",
+        "averagePosition": 5.95
+      }
+    },
+    {
+      "query": "分贝仪网页版",
+      "previous": {
+        "impressionsDisplay": "964",
+        "impressions": 964,
+        "clicks": 6,
+        "ctr": "0.62%",
+        "averagePosition": 8.64
+      },
+      "current": {
+        "impressionsDisplay": "1.0K",
+        "impressionsDerivedFromDailyTable": 1019,
+        "clicks": 8,
+        "ctr": "0.79%",
+        "averagePosition": 8.25
+      }
+    },
+    {
+      "query": "分贝测试仪网页版",
+      "previous": {
+        "impressions": 276,
+        "clicks": 3,
+        "ctr": "1.09%",
+        "averagePosition": 6.72
+      },
+      "current": {
+        "impressions": 316,
+        "clicks": 3,
+        "ctr": "0.95%",
+        "averagePosition": 5.85
+      }
+    },
+    {
+      "query": "分贝仪",
+      "previous": {
+        "impressions": 228,
+        "clicks": 2,
+        "ctr": "0.88%",
+        "averagePosition": 6.82
+      },
+      "current": {
+        "impressions": 184,
+        "clicks": 6,
+        "ctr": "3.26%",
+        "averagePosition": 7.9
+      }
+    },
+    {
+      "query": "db",
+      "previous": {
+        "impressions": 829,
+        "clicks": 0,
+        "ctr": "0.00%",
+        "averagePosition": 7.74
+      },
+      "current": {
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": "0.00%",
+        "averagePosition": null
+      },
+      "note": "Current zero impressions is explicitly shown in the Compare row; its UI 0.00 position is undefined rather than a rank improvement."
+    }
+  ],
+  "webPages": [
+    {
+      "url": "https://fenbeiceshi.com/",
+      "previous": {
+        "impressionsDisplay": "4.1K",
+        "clicks": 33,
+        "ctr": "0.81%",
+        "averagePosition": 7.11
+      },
+      "current": {
+        "impressionsDisplay": "3.0K",
+        "clicks": 28,
+        "ctr": "0.93%",
+        "averagePosition": 7.12
+      }
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/decibel-chart/",
+      "previous": {
+        "impressionsDisplay": "1.3K",
+        "impressionsDerivedFromDailyTable": 1295,
+        "clicks": 27,
+        "ctr": "2.08%",
+        "averagePosition": 6.08
+      },
+      "current": {
+        "impressions": 340,
+        "clicks": 4,
+        "ctr": "1.18%",
+        "averagePosition": 7.02
+      },
+      "positionDifferenceDisplay": 0.93
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/",
+      "previous": {
+        "impressions": 126,
+        "clicks": 5,
+        "ctr": "3.97%",
+        "averagePosition": 5.81
+      },
+      "current": {
+        "impressions": 70,
+        "clicks": 2,
+        "ctr": "2.86%",
+        "averagePosition": 5.9
+      }
+    }
+  ],
+  "webDeviceComparison": [
+    {
+      "device": "Desktop",
+      "previous": {
+        "impressionsDisplay": "4.9K",
+        "clicks": 45,
+        "ctr": "0.92%",
+        "averagePosition": 6.92
+      },
+      "current": {
+        "impressionsDisplay": "3.2K",
+        "clicks": 29,
+        "ctr": "0.92%",
+        "averagePosition": 6.84
+      }
+    },
+    {
+      "device": "Mobile",
+      "previous": {
+        "impressions": 716,
+        "clicks": 20,
+        "ctr": "2.79%",
+        "averagePosition": 6.51
+      },
+      "current": {
+        "impressions": 380,
+        "clicks": 7,
+        "ctr": "1.84%",
+        "averagePosition": 6.41
+      }
+    }
+  ],
+  "webCountryComparison": [
+    {
+      "country": "中华人民共和国",
+      "previous": {
+        "impressionsDisplay": "5.3K",
+        "clicks": 56,
+        "ctr": "1.06%",
+        "averagePosition": 7
+      },
+      "current": {
+        "impressionsDisplay": "3.3K",
+        "clicks": 32,
+        "ctr": "0.96%",
+        "averagePosition": 6.84
+      }
+    },
+    {
+      "country": "ww",
+      "previous": {
+        "impressions": 182,
+        "clicks": 5,
+        "averagePosition": 5.11
+      },
+      "current": {
+        "impressions": 131,
+        "clicks": 3,
+        "averagePosition": 5.92
+      },
+      "note": "Raw Bing label retained; geography not inferred."
+    },
+    {
+      "country": "美国",
+      "previous": {
+        "impressions": 116,
+        "clicks": 3,
+        "averagePosition": 5.36
+      },
+      "current": {
+        "impressions": 60,
+        "clicks": 1,
+        "averagePosition": 5.64
+      }
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-11-19",
+      "allImpressions": "1.4K",
+      "allClicks": 16,
+      "coreImpressions": 168,
+      "coreClicks": 4,
+      "webmeterImpressions": 93,
+      "webmeterClicks": 0,
+      "chartImpressions": 387,
+      "chartClicks": 5
+    },
+    {
+      "date": "2026-11-20",
+      "allImpressions": 731,
+      "allClicks": 12,
+      "coreImpressions": 99,
+      "coreClicks": 2,
+      "webmeterImpressions": 72,
+      "webmeterClicks": 0,
+      "chartImpressions": 247,
+      "chartClicks": 5
+    },
+    {
+      "date": "2026-11-21",
+      "allImpressions": 479,
+      "allClicks": 6,
+      "coreImpressions": 94,
+      "coreClicks": 1,
+      "webmeterImpressions": 57,
+      "webmeterClicks": 1,
+      "chartImpressions": 147,
+      "chartClicks": 3
+    },
+    {
+      "date": "2026-11-22",
+      "allImpressions": 726,
+      "allClicks": 9,
+      "coreImpressions": 170,
+      "coreClicks": 0,
+      "webmeterImpressions": 103,
+      "webmeterClicks": 1,
+      "chartImpressions": 176,
+      "chartClicks": 5
+    },
+    {
+      "date": "2026-11-23",
+      "allImpressions": 811,
+      "allClicks": 11,
+      "coreImpressions": 196,
+      "coreClicks": 2,
+      "webmeterImpressions": 164,
+      "webmeterClicks": 3,
+      "chartImpressions": 173,
+      "chartClicks": 4
+    },
+    {
+      "date": "2026-11-24",
+      "allImpressions": 808,
+      "allClicks": 6,
+      "coreImpressions": 199,
+      "coreClicks": 1,
+      "webmeterImpressions": 276,
+      "webmeterClicks": 0,
+      "chartImpressions": 99,
+      "chartClicks": 3
+    },
+    {
+      "date": "2026-11-25",
+      "allImpressions": 680,
+      "allClicks": 5,
+      "coreImpressions": 190,
+      "coreClicks": 1,
+      "webmeterImpressions": 199,
+      "webmeterClicks": 1,
+      "chartImpressions": 66,
+      "chartClicks": 2
+    },
+    {
+      "date": "2026-11-26",
+      "allImpressions": 528,
+      "allClicks": 4,
+      "coreImpressions": 162,
+      "coreClicks": 0,
+      "webmeterImpressions": 159,
+      "webmeterClicks": 0,
+      "chartImpressions": 56,
+      "chartClicks": 1
+    },
+    {
+      "date": "2026-11-27",
+      "allImpressions": 267,
+      "allClicks": 6,
+      "coreImpressions": 67,
+      "coreClicks": 1,
+      "webmeterImpressions": 75,
+      "webmeterClicks": 3,
+      "chartImpressions": 34,
+      "chartClicks": 0
+    },
+    {
+      "date": "2026-11-28",
+      "allImpressions": 184,
+      "allClicks": 4,
+      "coreImpressions": 61,
+      "coreClicks": 0,
+      "webmeterImpressions": 20,
+      "webmeterClicks": 2,
+      "chartImpressions": 37,
+      "chartClicks": 1
+    },
+    {
+      "date": "2026-11-29",
+      "allImpressions": 549,
+      "allClicks": 4,
+      "coreImpressions": 198,
+      "coreClicks": 1,
+      "webmeterImpressions": 148,
+      "webmeterClicks": 0,
+      "chartImpressions": 47,
+      "chartClicks": 1
+    },
+    {
+      "date": "2026-11-30",
+      "allImpressions": 637,
+      "allClicks": 6,
+      "coreImpressions": 223,
+      "coreClicks": 2,
+      "webmeterImpressions": 212,
+      "webmeterClicks": 1,
+      "chartImpressions": 39,
+      "chartClicks": 1
+    },
+    {
+      "date": "2026-12-01",
+      "allImpressions": 635,
+      "allClicks": 4,
+      "coreImpressions": 182,
+      "coreClicks": 0,
+      "webmeterImpressions": 204,
+      "webmeterClicks": 2,
+      "chartImpressions": 70,
+      "chartClicks": 0
+    },
+    {
+      "date": "2026-12-02",
+      "allImpressions": 731,
+      "allClicks": 8,
+      "coreImpressions": 209,
+      "coreClicks": 0,
+      "webmeterImpressions": 201,
+      "webmeterClicks": 0,
+      "chartImpressions": 57,
+      "chartClicks": 0
+    }
+  ],
+  "historicalBaseline20261130": {
+    "windows": ["2026-11-15/2026-11-21", "2026-11-22/2026-11-28"],
+    "allImpressionsDisplay": ["5.7K", "4K"],
+    "allClicks": [75, 45],
+    "queryImpressions": {
+      "db": [1672, 32],
+      "core": [713, 1045],
+      "webmeter": [428, 996]
+    },
+    "indexedUrls": 81,
+    "note": "db 1672 was derived by summing the prior daily UI table; original baselines remain separate from the current fixed-window comparison."
+  },
+  "index": {
+    "knownUrls": 92,
+    "indexedUrls": 90,
+    "errors": 0,
+    "warnings": 1,
+    "excluded": 1,
+    "sitemap": {
+      "lastSubmitted": "2026-11-24",
+      "lastCrawled": "2026-12-01",
+      "status": "success",
+      "discoveredUrls": 94
+    },
+    "urlInspection": [
+      {
+        "url": "https://fenbeiceshi.com/",
+        "indexed": true,
+        "lastCrawlDisplay": "今天 09:41",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexAllowed": true
+      },
+      {
+        "url": "https://fenbeiceshi.com/knowledge/decibel-chart/",
+        "indexed": true,
+        "lastCrawlDisplay": "今天 05:00",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexAllowed": true
+      },
+      {
+        "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/",
+        "indexed": true,
+        "lastCrawlDisplay": "02 Dec 2026 在 08:22",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexAllowed": true
+      }
+    ],
+    "inspectionTimeZoneIndependentlyConfirmed": false
+  },
+  "release": {
+    "id": "e90a6fed573435b74ef7c47a87a0f2b04ce8727d-31-1",
+    "deployedAtBeijing": "2026-12-01T12:59:30+08:00",
+    "scope": "Trend display, 150 display upper bound and associated range explanations; no search-title change identified in this release.",
+    "causalLimitation": "Core-query recovery starts on November 29, before the December 1 release. No causal attribution is established for the remaining chart-page decline."
+  },
+  "findings": [
+    "Core-query impressions recovered from the November 27–28 trough by November 29–December 2.",
+    "Whole-site clicks remain lower in the fixed-week comparison. The simplified chart-page click decrease is 27 to 4, while home clicks are 33 to 28.",
+    "The db query has explicitly zero reported impressions in the current comparison window; all-query rank averages do not describe fixed-query behavior.",
+    "Index count increased from 81 to 90. No current HTTP, robots, noindex or canonical block was found on the three primary pages.",
+    "There is not enough evidence to infer a site-wide penalty or a causal effect of a particular content edit."
+  ],
+  "limitations": [
+    "Raw CSV export was not obtained.",
+    "Search-performance detail after December 2 is unavailable in the refreshed report.",
+    "Small click samples and differing query populations limit causal inference.",
+    "No full historical server/CDN outage logs or fixed-query-by-device-by-country intersection baselines were inspected.",
+    "The one existing Bing warning was not separately diagnosed in this scoped follow-up."
+  ],
+  "nextStep": "Keep the present version; prioritize a separate review of the simplified chart page search-query coverage and snippets. A next equal-week comparison would be December 3–9 against November 26–December 2, after data is available around December 12; no new automation is created.",
+  "changes": "No product code, search title, production configuration, index submission, Git commit or push was performed."
+}
