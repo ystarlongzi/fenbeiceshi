@@ -10,6 +10,11 @@ export const noiseReduction: SiteContent = {
     "How to Reduce Noise at Home and Work",
     "房間太吵怎麼辦？居家與辦公降噪方法",
   ),
+  summary: t(
+    "卧室、家电或办公室太吵，先从哪里改善？按声音来源了解吸音、隔音和减振的区别，找到适合日常场景的降噪办法，并用同条件测量比较调整前后的变化。",
+    "Bedroom, appliance or office too noisy? Learn when absorption, sound insulation or vibration control can help, find practical noise reduction steps and compare changes under the same conditions.",
+    "臥室、家電或辦公室太吵，先從哪裡改善？依聲音來源瞭解吸音、隔音和減振的區別，找到適合日常情境的降噪方法，並用相同條件測量比較調整前後的變化。",
+  ),
   description: t(
     "卧室、家电或办公室太吵，先从哪里改善？从声源、传播路径和接收位置找原因，分清吸音、隔音与减振各自能解决什么问题。结合关窗、设备摆放、门缝与室内反射等日常场景，选择先做的调整，再用相同设备、距离和设置比较变化。文章还说明低频与结构传声为什么难处理，以及何时需要专业评估；网页估算只用于观察，不能直接证明隔声性能或是否达标。",
     "Bedroom, appliance or office too noisy? Learn when absorption, sound insulation or vibration control can help, find practical noise reduction steps and compare changes under the same conditions.",

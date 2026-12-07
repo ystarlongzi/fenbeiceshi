@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import { articles } from "../../src/lib/content/articles.ts";
+import { text } from "../../src/lib/content/types.ts";
 import { href } from "../../src/lib/routing/pages.ts";
 import { localize } from "../../src/lib/i18n/text.ts";
 import type { Locale } from "../../src/features/sound-meter/types.ts";
+import { escapeText } from "./html.ts";
 
 export function checkHomeKnowledge(html: string, locale: Locale) {
   const path = href("meter", locale);
@@ -90,10 +92,18 @@ export function checkKnowledgeDirectory(html: string, locale: Locale) {
     understand?.includes(`href="${href("when-professional-meter", locale)}"`),
     `理解读数分组缺少专业检测选择入口：${path}`,
   );
-  for (const article of articles.filter((item) => !item.parentId))
+  for (const article of articles.filter((item) => !item.parentId)) {
     assert.equal(
       main.split(`href="${href(article.id, locale)}"`).length - 1,
       1,
       `知识分组应完整且不重复地保留顶层文章：${path} → ${article.id}`,
     );
+    if (article.summary) {
+      const summary = escapeText(text(article.summary, locale));
+      const description = escapeText(text(article.description, locale));
+      assert.ok(main.includes(`<p>${summary}</p>`), `目录缺少文章短摘要：${path} → ${article.id}`);
+      if (summary !== description)
+        assert.ok(!main.includes(description), `目录不应复用搜索描述：${path} → ${article.id}`);
+    }
+  }
 }

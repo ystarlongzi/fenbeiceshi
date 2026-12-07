@@ -20,6 +20,7 @@ export interface SiteContent {
   parentId?: string;
   title: LocalizedText;
   description: LocalizedText;
+  summary?: LocalizedText;
   takeaway: LocalizedText;
   sections: ContentSection[];
   sources: Source[];

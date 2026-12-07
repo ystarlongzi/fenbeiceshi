@@ -35,6 +35,11 @@ export const articles: SiteContent[] = [
       "Are Phone Decibel Meters Accurate?",
       "手機測分貝準嗎？常見誤差與測量方法",
     ),
+    summary: t(
+      "手机测分贝准不准，要看设备、软件和测量条件。了解读数不一致的原因，按同一设备、位置和距离比较声音变化，分清读数修正的作用，以及何时需要专业声级计或检测。",
+      "Why do phones show different decibel readings? Learn how microphones, audio processing and distance affect results, how to compare noise consistently and when you need a professional meter.",
+      "手機測分貝準不準，要看裝置、軟體和量測條件。瞭解讀數不一致的原因，按同一裝置、位置和距離比較聲音變化，分清讀數修正的作用，以及何時需要專業噪音計或檢測。",
+    ),
     description: t(
       "手机测分贝准不准，要看设备、软件和测量条件。了解麦克风灵敏度、自动增益、降噪、声源距离与摆放位置为什么会改变读数，按同一设备和设置比较开关窗或家电运行前后的声音变化。文章说明手动读数修正能做什么、不能做什么，区分专业应用的验证结果与本站未经校准的网页估算，并列出投诉、职业暴露等需要专业声级计或检测服务的情况及准备方向。",
       "Why do phones show different decibel readings? Learn how microphones, audio processing and distance affect results, how to compare noise consistently and when you need a professional meter.",
@@ -269,6 +274,11 @@ export const articles: SiteContent[] = [
       "麦克风打不开怎么办？网页权限与设备排查",
       "Microphone Not Working? Fix Browser Access",
       "麥克風打不開怎麼辦？網頁權限與裝置排查",
+    ),
+    summary: t(
+      "分贝测试没反应，或一直提示等待麦克风？按问题检查浏览器和系统权限、设备连接与应用占用，找到授权被拒绝、找不到输入或测量突然中断时的处理方法，恢复噪音测试。",
+      "Decibel meter not responding or waiting for the microphone? Check browser and system permissions, device connections and app conflicts to fix denied access, missing inputs or interrupted capture.",
+      "分貝測試沒反應，或一直提示等待麥克風？依問題檢查瀏覽器和系統權限、裝置連線與應用程式占用，找到授權被拒絕、找不到輸入或測量突然中斷時的處理方法，恢復噪音測試。",
     ),
     description: t(
       "分贝测试没反应，或一直提示等待麦克风？从安全连接、浏览器授权和系统权限开始，检查设备连接、输入选择及其他应用占用，区分授权被拒绝、找不到麦克风、无法读取和采集中断等情况。按步骤恢复测量，了解后台与锁屏限制，以及结束后怎样停止访问麦克风。页面说明输入信号与估算分贝的区别；未获得数据时，不把零值当作测量成功。",

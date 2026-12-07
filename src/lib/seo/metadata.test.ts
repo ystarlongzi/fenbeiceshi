@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test, { before } from "node:test";
 import { breadcrumbData, pageMetadata } from "./metadata.ts";
-import { canonicalHref, pageById } from "../routing/pages.ts";
+import { canonicalHref, pageById, contents } from "../routing/pages.ts";
 import { text } from "../content/types.ts";
 import { locales } from "../i18n/locales.ts";
 import { localize } from "../i18n/text.ts";
@@ -61,6 +61,21 @@ test("27 种语言帮助页与知识文章的面包屑归属知识与帮助", ()
         ["meter", "knowledge", id].map((page) => canonicalHref(page, locale)),
       );
       assert.equal(items[1].name, localize(locale, "知识与帮助", "Knowledge & help", "知識與幫助"));
+    }
+  }
+});
+
+test("目录短摘要保留简繁阅读长度，其他语言沿用原描述", () => {
+  for (const id of ["microphone-help", "phone-accuracy", "decibel-chart", "noise-reduction"]) {
+    const content = contents.find((item) => item.id === id);
+    assert.ok(content?.summary, id);
+    for (const locale of locales) {
+      const summary = text(content.summary, locale);
+      const description = pageMetadata(id, locale).description;
+      if (locale === "zh-CN" || locale === "zh-TW") {
+        assert.ok([...summary].length <= 100, `${id} / ${locale}`);
+        assert.notEqual(summary, description);
+      } else assert.equal(summary, description, `${id} / ${locale}`);
     }
   }
 });

@@ -148,7 +148,7 @@ export function KnowledgePage({ locale }: { locale: Locale }) {
               <Link key={article.id} href={href(article.id, locale)}>
                 <div>
                   <h3>{text(article.title, locale)}</h3>
-                  <p>{text(article.description, locale)}</p>
+                  <p>{text(article.summary ?? article.description, locale)}</p>
                 </div>
                 <LinkArrow size={20} className={styles.articleArrow} />
               </Link>
@@ -187,7 +187,7 @@ export function KnowledgePage({ locale }: { locale: Locale }) {
                     <Link key={article.id} href={href(article.id, locale)}>
                       <div>
                         <h4>{text(article.title, locale)}</h4>
-                        <p>{text(article.description, locale)}</p>
+                        <p>{text(article.summary ?? article.description, locale)}</p>
                       </div>
                       <LinkArrow size={20} className={styles.articleArrow} />
                     </Link>
