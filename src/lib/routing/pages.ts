@@ -30,9 +30,9 @@ export const sitePages: SitePage[] = [
       "免費線上分貝計 - 手機噪音測試與即時 dB 測量",
     ),
     description: translations(
-      "免费分贝仪网页版，手机或电脑打开网页就能在线测分贝，无需下载安装。用麦克风查看估算噪音分贝（dB）与实时趋势，比较房间、家电或周围环境的声音变化，测完可保存记录、导出报告。",
+      "免费分贝仪网页版，手机或电脑打开网页就能在线测分贝，无需下载安装。用麦克风查看估算噪音分贝与实时趋势，比较房间、家电或周围环境的声音变化。支持切换仪表、全屏观察，测完可添加备注，保存本机记录或导出 CSV、Excel、PDF 报告。音频在本机处理，录音按需开启；读数未经专业校准，适合同条件比较，不能代替专业检测。",
       "Free online decibel meter for your phone or computer. No download or installation. View estimated sound levels in dB and live noise changes, check rooms or appliances, and save readings or export a report.",
-      "免費線上分貝計，手機或電腦開啟網頁就能測噪音，免下載安裝。即時顯示估算分貝（dB）和噪音變化，看看房間、家電或周圍環境有多吵，測完還能儲存記錄、匯出報告。",
+      "免費線上分貝計，手機或電腦開啟網頁就能測噪音，免下載安裝。用麥克風查看估算分貝與即時趨勢，比較房間、家電或周圍環境的聲音變化。支援切換儀表、全螢幕觀察，測完可新增備註，儲存本機記錄或匯出 CSV、Excel、PDF 報告。音訊在本機處理，錄音依需要開啟；讀數未經專業校正，適合相同條件比較，不能取代專業檢測。",
     ),
     index: true,
   },

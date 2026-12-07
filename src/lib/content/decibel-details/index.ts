@@ -117,9 +117,11 @@ function buildContent(
       `${definition.chineseHeading?.zhTW ?? `${range} 分貝有多大？`}${definition.topic.zhTW}`,
     ),
     description: t(
-      `${definition.chineseHeading?.zh ?? `${range} 分贝听起来有多响？`}${definition.perception.zh}`,
+      definition.chineseDescription?.zh ??
+        `${definition.chineseHeading?.zh ?? `${range} 分贝听起来有多响？`}${definition.perception.zh}`,
       `How loud is ${range} dB? ${definition.perception.en}`,
-      `${definition.chineseHeading?.zhTW ?? `${range} 分貝聽起來有多響？`}${definition.perception.zhTW}`,
+      definition.chineseDescription?.zhTW ??
+        `${definition.chineseHeading?.zhTW ?? `${range} 分貝聽起來有多響？`}${definition.perception.zhTW}`,
     ),
     takeaway: definition.perception,
     sections: [

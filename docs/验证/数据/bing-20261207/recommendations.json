@@ -1,0 +1,166 @@
+{
+  "collectedOn": "2026-12-07",
+  "site": "https://fenbeiceshi.com/",
+  "source": "已登录 Bing Webmaster Tools 建议与反向链接页面，人工界面读取；不是平台原始导出。",
+  "reportUrl": "https://www.bing.com/webmasters/seoreports?siteUrl=https://fenbeiceshi.com/",
+  "report": {
+    "errors": 15,
+    "pages": 14,
+    "issues": [
+      {
+        "ruleId": 118,
+        "type": "元描述过短",
+        "pages": 14
+      },
+      {
+        "ruleId": 110,
+        "type": "缺少高质量入站链接",
+        "errors": 1
+      }
+    ],
+    "backlinks": "无可用数据"
+  },
+  "fixStatus": "已完成本地修改，尚未发布；未确认 Bing 重新抓取或告警消失。",
+  "pages": [
+    {
+      "url": "https://fenbeiceshi.com/",
+      "pageId": "meter",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "免费分贝仪网页版，手机或电脑打开网页就能在线测分贝，无需下载安装。用麦克风查看估算噪音分贝（dB）与实时趋势，比较房间、家电或周围环境的声音变化，测完可保存记录、导出报告。",
+      "length": 86,
+      "sourceMatches": true,
+      "localAfterLength": 157
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/decibel-chart/",
+      "pageId": "decibel-chart",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "40、60、80 分贝分别有多响？用分贝对照表查询 31 项日常声音，从轻声说话到家电、车流和演出，按声音名称或数值查找参考。也能了解噪音大小与持续时间的关系，进一步查看听力保护知识。",
+      "length": 92,
+      "sourceMatches": true,
+      "localAfterLength": 159
+    },
+    {
+      "url": "https://fenbeiceshi.com/guide/",
+      "pageId": "guide",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "第一次用手机或电脑测噪音？跟着步骤允许麦克风、开始分贝测试，查看实时读数和声音变化。这里也介绍仪表切换、全屏、录音，以及测完后保存记录和导出报告的方法。",
+      "length": 76,
+      "sourceMatches": true,
+      "localAfterLength": 158
+    },
+    {
+      "url": "https://fenbeiceshi.com/calibration/",
+      "pageId": "calibration",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "分贝读数偏高或偏低，应该怎么调？了解正数调高、负数调低的操作，用简单例子看懂读数修正何时生效、怎样恢复默认，以及如何与参考声级计对照。手动修正与专业校准的区别也在这里说明。",
+      "length": 86,
+      "sourceMatches": true,
+      "localAfterLength": 157
+    },
+    {
+      "url": "https://fenbeiceshi.com/faq/",
+      "pageId": "faq",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "分贝测试免费吗，手机测量准不准，麦克风打不开怎么办？按六类查找 17 个常见问题，了解手机和电脑使用、后台测量限制、录音、记录保存与报告下载，也能从答案进入详细操作说明。",
+      "length": 85,
+      "sourceMatches": true,
+      "localAfterLength": 159
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/about/",
+      "pageId": "about",
+      "locale": "zh-TW",
+      "status": 200,
+      "description": "瞭解分貝測試這款免費線上分貝計：為什麼製作這個工具，網頁怎樣估算聲音大小，以及測量、錄音和本機記錄適合怎樣使用。這裡也介紹維護方式和工具能力，幫助你瞭解本站。",
+      "length": 79,
+      "sourceMatches": true,
+      "localAfterLength": 160
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/noise-reduction/",
+      "pageId": "noise-reduction",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "卧室、家电或办公室太吵，先从哪里改善？按声音来源了解吸音、隔音和减振的区别，找到适合日常场景的降噪办法，并用同条件测量比较调整前后的变化。",
+      "length": 69,
+      "sourceMatches": true,
+      "localAfterLength": 160
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/microphone-permission/",
+      "pageId": "microphone-help",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "分贝测试没反应，或一直提示等待麦克风？按问题检查浏览器和系统权限、设备连接与应用占用，找到授权被拒绝、找不到输入或测量突然中断时的处理方法，恢复噪音测试。",
+      "length": 77,
+      "sourceMatches": true,
+      "localAfterLength": 153
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/decibel-chart/65-75-db/",
+      "pageId": "decibel-65-75",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "65–75 分贝听起来有多响？可以用较热闹餐厅里的整体环境声理解这组范围。人流、测点与室内声学条件需要放在一起看。",
+      "length": 57,
+      "sourceMatches": true,
+      "localAfterLength": 159
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/98-db/",
+      "pageId": "decibel-98",
+      "locale": "zh-TW",
+      "status": 200,
+      "description": "98 分貝聽起來有多響？手持電鑽是較強裝置聲的參考。空轉與實際鑽孔是不同運轉條件，材料、負載和位置也會改變聲音。",
+      "length": 56,
+      "sourceMatches": true,
+      "localAfterLength": 160
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/100-db/",
+      "pageId": "decibel-100",
+      "locale": "zh-TW",
+      "status": 200,
+      "description": "100 分貝聽起來有多響？吹風機與雷聲都出現在 100 這個數值上，但聲音的持續方式與單位不同。它們適合幫助認識量級，不能直接當作等效聲音。",
+      "length": 70,
+      "sourceMatches": true,
+      "localAfterLength": 159
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/knowledge/decibel-chart/80-110-db/",
+      "pageId": "decibel-80-110",
+      "locale": "zh-TW",
+      "status": 200,
+      "description": "80–110 分貝聽起來有多響？摩托車或越野車的聲音會隨負載和經過距離改變。這個較寬的範圍，更適合連同車輛狀態一起理解。",
+      "length": 60,
+      "sourceMatches": true,
+      "localAfterLength": 158
+    },
+    {
+      "url": "https://fenbeiceshi.com/knowledge/phone-decibel-accuracy/",
+      "pageId": "phone-accuracy",
+      "locale": "zh-CN",
+      "status": 200,
+      "description": "手机测分贝准不准，要看设备、软件和测量条件。了解读数不一致的原因，按同一设备、位置和距离比较声音变化，分清读数修正的作用，以及何时需要专业声级计或检测。",
+      "length": 76,
+      "sourceMatches": true,
+      "localAfterLength": 160
+    },
+    {
+      "url": "https://fenbeiceshi.com/zh-tw/",
+      "pageId": "meter",
+      "locale": "zh-TW",
+      "status": 200,
+      "description": "免費線上分貝計，手機或電腦開啟網頁就能測噪音，免下載安裝。即時顯示估算分貝（dB）和噪音變化，看看房間、家電或周圍環境有多吵，測完還能儲存記錄、匯出報告。",
+      "length": 77,
+      "sourceMatches": true,
+      "localAfterLength": 154
+    }
+  ]
+}

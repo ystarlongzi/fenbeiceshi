@@ -52,6 +52,10 @@ export const speechTrafficDetails: SoundDetailDefinition[] = [
   },
   {
     soundIds: ["restaurant"],
+    chineseDescription: {
+      zh: "65–75 分贝有多响？用较热闹餐厅的环境声理解这组参考范围，看看人流、背景音乐、餐具碰撞和座位位置怎样影响交谈。页面保留 EPA 1979 年资料的 65–75 dB 示例，提供声音量级对比、听力风险说明与生活问答，解释手机读数为何不同。这个范围不是所有餐厅的固定评级，比较两次读数时仍要核对距离、背景声和测量条件。",
+      zhTW: "65–75 分貝有多響？用較熱鬧餐廳的環境聲理解這組參考範圍，看看來客數、背景音樂、餐具碰撞和座位位置怎樣影響交談。頁面保留 EPA 1979 年資料的 65–75 dB 示例，提供聲音量級對比、聽力風險說明與生活問答，解釋手機讀數為何不同。這個範圍不是所有餐廳的固定評級，比較兩次讀數時仍要核對距離、背景聲和量測條件。",
+    },
     perception: t(
       "可以用较热闹餐厅里的整体环境声理解这组范围。人流、测点与室内声学条件需要放在一起看。",
       "Think of the overall sound in a busy restaurant. Occupancy, measurement position and room acoustics all belong in the comparison.",
@@ -137,6 +141,10 @@ export const speechTrafficDetails: SoundDetailDefinition[] = [
   },
   {
     soundIds: ["motorcycle"],
+    chineseDescription: {
+      zh: "80–110 分贝有多响？摩托车与越野车的声音会随车型、转速、加速状态和经过距离改变。介绍 NIDCD 的 80–110 dBA 参考范围，比较相近声级，说明经过的声音与持续暴露的区别，附听力风险、生活问答和原始来源。范围两端都不是所有车辆的固定声级；理解网页估算时，核对位置、背景声与测量条件，不能判定车辆是否达标。",
+      zhTW: "80–110 分貝有多響？機車與越野車的聲音會隨車型、轉速、加速狀態和經過距離改變。介紹 NIDCD 的 80–110 dBA 參考範圍，比較相近聲級，說明經過的聲音與持續暴露的區別，附聽力風險、生活問答和原始來源。範圍兩端都不是所有車輛的固定聲級；理解網頁估算時，核對位置、背景聲與量測條件，不能判定車輛是否達標。",
+    },
     perception: t(
       "摩托车或越野车的声音会随负载和经过距离改变。这个较宽的范围，更适合连同车辆状态一起理解。",
       "Motorcycle or dirt-bike sound changes with engine load and passing distance. Read this broad range alongside the vehicle’s operating state.",

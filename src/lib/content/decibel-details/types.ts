@@ -15,6 +15,7 @@ export interface SoundDetailDefinition {
   soundIds: string[];
   updated?: string;
   chineseHeading?: Pick<LocalizedText, "zh" | "zhTW">;
+  chineseDescription?: Pick<LocalizedText, "zh" | "zhTW">;
   topic: LocalizedText;
   perception: LocalizedText;
   answer: LocalizedText;

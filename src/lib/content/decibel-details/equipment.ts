@@ -4,6 +4,10 @@ import type { SoundDetailDefinition } from "./types.ts";
 export const equipmentDetails: SoundDetailDefinition[] = [
   {
     soundIds: ["drill"],
+    chineseDescription: {
+      zh: "98 分贝有多响？手持电钻可帮助理解较强设备声，但空转、钻木头与钻墙的声音会随材料、负载和位置改变。介绍 NIOSH 资料中的 98 dB 示例，对比相近声级，解释钻孔振动怎样沿墙体传播，附听力风险、生活问答与原始来源。参考资料未给出统一测距，不能把数值当成所有电钻的固定输出；网页读数也不能代替专业测量或耳部暴露评估。",
+      zhTW: "98 分貝有多響？手持電鑽可幫助理解較強裝置聲，但空轉、鑽木頭與鑽牆的聲音會隨材料、負載和位置改變。介紹 NIOSH 資料中的 98 dB 示例，對比相近聲級，解釋鑽孔振動怎樣沿牆體傳播，附聽力風險、生活問答與原始來源。參考資料未給出統一測距，不能把數值當成所有電鑽的固定輸出；網頁讀數也不能取代專業量測或耳部暴露評估。",
+    },
     perception: t(
       "手持电钻是较强设备声的参考。空转与实际钻孔是不同工况，材料、负载和位置也会改变声音。",
       "A hand drill is an example of strong equipment noise. Free running and drilling are different conditions, with material, load and position also affecting the sound.",
@@ -46,6 +50,10 @@ export const equipmentDetails: SoundDetailDefinition[] = [
   },
   {
     soundIds: ["hair-dryer", "thunder"],
+    chineseDescription: {
+      zh: "100 分贝有多响？吹风机与雷声都能帮助建立印象，但 WHO 的吹风机示例为 100 dB，NPS 的雷声示例为 100 dBA，持续方式、单位和环境各不相同。保留条件与来源，提供声音量级对比、听力风险及常见问题，说明换档位、距离和气流为什么影响观察。相同数字不代表等效声音，网页估算也不能作为专业声级或听力防护依据。",
+      zhTW: "100 分貝有多響？吹風機與雷聲都能幫助建立印象，但 WHO 的吹風機示例為 100 dB，NPS 的雷聲示例為 100 dBA，持續方式、單位和環境各不相同。保留條件與來源，提供聲音量級對比、聽力風險及常見問題，說明換檔位、距離和氣流為什麼影響觀察。相同數字不代表等效聲音，網頁估算也不能作為專業聲級或聽力防護依據。",
+    },
     perception: t(
       "吹风机与雷声都出现在 100 这个数值上，但声音的持续方式与单位不同。它们适合帮助认识量级，不能直接当作等效声音。",
       "Hair dryers and thunder both appear at 100, but their timing and unit labels differ. They help illustrate a level without becoming equivalent measurements.",

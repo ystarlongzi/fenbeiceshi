@@ -57,9 +57,9 @@ export const decibelChart: SiteContent = {
     "分貝對照表：常見聲音有多大？",
   ),
   description: t(
-    "40、60、80 分贝分别有多响？用分贝对照表查询 31 项日常声音，从轻声说话到家电、车流和演出，按声音名称或数值查找参考。也能了解噪音大小与持续时间的关系，进一步查看听力保护知识。",
+    "40、60、80 分贝分别有多响？分贝对照表收录 31 项日常声音，按七档查看轻声说话、家电、车流和演出的参考范围，也可按名称或数值搜索。展开查看条件，进入分贝详情了解场景与来源。表后列出 NIOSH 与 OSHA 职业暴露时长及风险提示，帮助理解声音大小和持续时间的关系；参考值保留原始单位，不能用网页估算判断合规。",
     "How loud are 40, 60 or 80 decibels? Search 31 everyday sounds, from whispers to appliances, traffic and concerts, then explore how sound level and duration relate to hearing protection.",
-    "40、60、80 分貝分別有多響？用分貝對照表查詢 31 項日常聲音，從輕聲說話到家電、車流和演出，依聲音名稱或數值查找參考。也能瞭解噪音大小與持續時間的關係，進一步查看聽力保護知識。",
+    "40、60、80 分貝分別有多響？分貝對照表收錄 31 項日常聲音，依七級查看輕聲說話、家電、車流和演出的參考範圍，也可依名稱或數值搜尋。展開查看條件，進入分貝詳情瞭解情境與來源。表後列出 NIOSH 與 OSHA 職業暴露時長及風險提示，幫助理解聲音大小和持續時間的關係；參考值保留原始單位，不能用網頁估算判斷合規。",
   ),
   takeaway: t(
     chineseChartIntro.map((part) => part.before.zh + part.label + part.after.zh).join(""),

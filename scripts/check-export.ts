@@ -19,6 +19,7 @@ import { checkChartOverview } from "./export-checks/chart-overview.ts";
 import { checkDetailContext } from "./export-checks/detail-context.ts";
 import { checkPhoneAccuracy } from "./export-checks/phone-accuracy.ts";
 import { escapeText } from "./export-checks/html.ts";
+import { checkPageMetadata } from "./export-checks/metadata.ts";
 import { soundReferences, soundSources } from "../src/lib/content/sound-references.ts";
 import { soundBands } from "../src/lib/content/sound-bands.ts";
 import {
@@ -91,26 +92,7 @@ for (const page of sitePages) {
         `构建后的语言引导行为不正确：${path} → ${saved}`,
       );
     }
-    assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, path);
-    const canonical = [...html.matchAll(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/g)].map(
-      (m) => m[1],
-    );
-    assert.deepEqual(canonical, [SITE_URL + path], path);
-    const title = html.match(/<title>(.*?)<\/title>/)?.[1];
-    assert.ok(title && !titles.has(title), `标题缺失或重复：${path}`);
-    titles.add(title);
-    assert.match(html, /<meta name="description" content="[^"]+"/, path);
-    const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
-    assert.equal(noindex, !page.index, path);
-    if (locale === "zh-TW") {
-      const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
-      const visible = main.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
-      assert.doesNotMatch(
-        visible,
-        /麦克风|分贝|导出数据|常见问题|准备就绪|测量设置|保存报告/,
-        `繁体正文不得回退到简体界面：${path}`,
-      );
-    }
+    checkPageMetadata(html, page, locale, titles);
     if (page.id === "knowledge") checkKnowledgeDirectory(html, locale);
     if (page.id === "phone-accuracy") checkPhoneAccuracy(html, locale);
     if (page.id === "meter") {
