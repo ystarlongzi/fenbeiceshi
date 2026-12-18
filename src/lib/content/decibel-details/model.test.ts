@@ -104,7 +104,7 @@ test("声级入口只匹配已存在的准确单值或完整范围，不把落�
   assert.equal(detailForLevel({ min: 47, max: 70 }), undefined);
 });
 
-test("50 分贝中文查询由完整家庭范围承接，标题覆盖不改写原始声级或国际词条", () => {
+test("50 分贝查询仍由完整家庭范围承接，简体标题使用范围且不改写原始声级或其他语言", () => {
   const home = detailForSound("home");
   assert.equal(home.key, "45-55");
   assert.equal(home.content.slug, "knowledge/decibel-chart/45-55-db");
@@ -117,9 +117,18 @@ test("50 分贝中文查询由完整家庭范围承接，标题覆盖不改写�
   });
   for (const locale of ["zh-CN", "zh-TW"] as const) {
     const heading = home.chineseHeading[locale === "zh-CN" ? "zh" : "zhTW"];
-    assert.ok(text(home.content.title, locale).startsWith(heading));
+    if (locale === "zh-CN") {
+      assert.equal(
+        text(home.content.title, locale),
+        "45–55 分贝是什么概念？噪音有多大？相当于什么声音？",
+      );
+    } else assert.ok(text(home.content.title, locale).startsWith(heading));
     assert.match(text(home.content.title, locale), /45–55/);
-    assert.ok(String(pageMetadata(home.content.id, locale).title).startsWith(heading));
+    assert.ok(
+      String(pageMetadata(home.content.id, locale).title).startsWith(
+        text(home.content.title, locale),
+      ),
+    );
     assert.match(text(home.content.takeaway, locale), /50.*45–55 dB/);
   }
   assert.equal(home.content.title.en, "How loud is 45–55 dB? Background noise at home");

@@ -24,15 +24,17 @@ export function SoundDetailPage({ detail, locale }: { detail: SoundDetail; local
       locale={locale}
       className={styles.article}
       heading={
-        chinese && detail.chineseHeading
-          ? detail.chineseHeading[chinese]
-          : formatLocalized(
-              locale,
-              `${range} 分贝有多大？`,
-              "How loud is {range} dB?",
-              `${range} 分貝有多大？`,
-              { range },
-            )
+        locale === "zh-CN"
+          ? text(detail.content.title, locale)
+          : chinese && detail.chineseHeading
+            ? detail.chineseHeading[chinese]
+            : formatLocalized(
+                locale,
+                `${range} 分贝有多大？`,
+                "How loud is {range} dB?",
+                `${range} 分貝有多大？`,
+                { range },
+              )
       }
       overview={<SoundOverview detail={detail} locale={locale} />}
       sectionClasses={{

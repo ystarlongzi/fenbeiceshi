@@ -52,7 +52,7 @@ export const decibelChart: SiteContent = {
   kind: "article",
   updated: "2026-11-24",
   title: t(
-    "分贝对照表：常见声音有多大？",
+    "分贝对照表：10-120分贝声音有多大，相当于什么声音？",
     "Decibel Chart: How Loud Are Everyday Sounds?",
     "分貝對照表：常見聲音有多大？",
   ),

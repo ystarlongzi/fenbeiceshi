@@ -112,7 +112,7 @@ function buildContent(
     kind: "article",
     updated: definition.updated ?? "2026-10-25",
     title: t(
-      `${definition.chineseHeading?.zh ?? `${range} 分贝有多大？`}${definition.topic.zh}`,
+      `${range} 分贝是什么概念？噪音有多大？相当于什么声音？`,
       `How loud is ${range} dB? ${definition.topic.en}`,
       `${definition.chineseHeading?.zhTW ?? `${range} 分貝有多大？`}${definition.topic.zhTW}`,
     ),

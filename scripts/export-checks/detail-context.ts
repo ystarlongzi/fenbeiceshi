@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import type { SoundDetail } from "../../src/lib/content/decibel-details/index.ts";
 import type { Locale } from "../../src/features/sound-meter/types.ts";
 import { href } from "../../src/lib/routing/pages.ts";
+import { text } from "../../src/lib/content/types.ts";
 import { escapeText } from "./html.ts";
 
 export function checkDetailContext(html: string, detail: SoundDetail, locale: Locale) {
@@ -14,9 +15,11 @@ export function checkDetailContext(html: string, detail: SoundDetail, locale: Lo
   );
   if (!chinese) return;
 
-  if (detail.chineseHeading) {
+  if (locale === "zh-CN" || detail.chineseHeading) {
+    const heading =
+      locale === "zh-CN" ? text(detail.content.title, locale) : detail.chineseHeading![chinese];
     assert.ok(
-      html.includes(`<h1>${escapeText(detail.chineseHeading[chinese])}</h1>`),
+      html.includes(`<h1>${escapeText(heading)}</h1>`),
       `中文查询标题必须静态输出：${locale} → ${detail.key}`,
     );
   }

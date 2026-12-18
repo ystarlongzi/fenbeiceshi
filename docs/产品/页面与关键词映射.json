@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-18",
   "domain": "https://fenbeiceshi.com",
   "status": "planning-only",
   "market": "简体与繁体使用 fenbeiceshi.com，英文及其他 24 种语言使用 soundmetergo.com；各语言词形与搜索需求需分别验证。",
   "keywordEvidence": "首页候选词早期结合用户确认与 2026 年 9 月桌面端关键词截图调整；截图中的 Traffic 与 CPC 不等于搜索量。2026-11-22 已读取 Bing 关键词研究的中国大陆／简体中文／全设备数据（2026-08-22 至 2026-11-19），并对照本站近 30 天 Web 查询表现（2026-10-23 至 2026-11-21，全地区）。2026-11-23 先调整简体首页文案，数据与验证见 docs/验证/Bing中文首页SEO调整验证.md。两份报告的周期与筛选不同，不能相除计算市场份额，也不代表百度或 Google 的搜索量、难度与排名。",
-  "implementationNote": "本文件不是可发布路由注册表。每种语言通过发布门槛后，才能进入应用的已发布内容数据；只渲染当前语言实际发布的关联目标。",
+  "implementationNote": "本文件不是可发布路由注册表。每种语言通过发布门槛后，才能进入应用的已发布内容数据；只渲染当前语言实际发布的关联目标。2026-12-18 仅更新简体分贝对照页及 28 个详情页的标题与 H1，本批尚未部署；此前发布状态指原有内容，当前标题以 docs/验证/分贝对照与详情标题调整验证.md 的验证和发布记录为准。",
   "internationalRelease": {
     "status": "implemented-not-deployed",
     "origin": "https://soundmetergo.com",
@@ -582,7 +582,7 @@
       "kind": "article",
       "priority": "P0",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/","wave":"P0","title":"分贝对照表：常见声音有多大？ - 分贝测试","h1":"分贝对照表：常见声音有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/","wave":"P0","title":"分贝对照表：10-120分贝声音有多大，相当于什么声音？ - 分贝测试","h1":"分贝对照表：10-120分贝声音有多大，相当于什么声音？",
         "description": "40、60、80 分贝分别有多响？用分贝对照表查询 31 项日常声音，从轻声说话到家电、车流和演出，按声音名称或数值查找参考。也能了解噪音大小与持续时间的关系，进一步查看听力保护知识。","keywords":["分贝对照表", "声音分贝对照表", "常见声音分贝", "环境噪音分贝等级", "声音大小对照"],
         "origin": "https://fenbeiceshi.com"},
         "en": {"path":"/knowledge/decibel-chart/","wave":"P0","title":"Decibel Chart: How Loud Are Everyday Sounds? - SoundMeterGo","h1":"Decibel Chart: How Loud Are Everyday Sounds?",
@@ -614,7 +614,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/10-db/","wave":"P1","title":"10 分贝有多大？呼吸声与安静环境 - 分贝测试","h1":"10 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/10-db/","wave":"P1","title":"10 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"10 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "10 分贝听起来有多响？非常轻的声音，可以用正常呼吸来理解。需要很安静的背景，才容易注意到这一级别的声音。","keywords":["10 分贝有多大", "正常呼吸多少分贝", "10 分贝能听见吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/10-db/","wave":"P1","title":"10 分貝有多大？呼吸聲與安靜環境 - 分貝測試","h1":"10 分貝有多大？",
@@ -639,7 +639,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/20-db/","wave":"P1","title":"20 分贝有多大？树叶沙沙声 - 分贝测试","h1":"20 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/20-db/","wave":"P1","title":"20 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"20 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "20 分贝听起来有多响？细小的自然背景声，可以用树叶沙沙声建立印象。风况和观察位置变化，听到的声音也会变化。","keywords":["20 分贝有多大", "树叶沙沙声多少分贝", "树叶声真的只有 20 分贝吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/20-db/","wave":"P1","title":"20 分貝有多大？樹葉沙沙聲 - 分貝測試","h1":"20 分貝有多大？",
@@ -664,7 +664,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/30-db/","wave":"P1","title":"30 分贝有多大？轻声耳语与安静房间 - 分贝测试","h1":"30 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/30-db/","wave":"P1","title":"30 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"30 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "30 分贝听起来有多响？接近轻声耳语，属于比较轻的声音。耳语的距离和周围背景会改变读数，不能用这个例子直接代表整间卧室的安静程度。","keywords":["30 分贝有多大", "轻声耳语多少分贝", "30 分贝适合睡觉吗"],"status":"deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/30-db/","wave":"P1","title":"30 分貝有多大？輕聲耳語與安靜房間 - 分貝測試","h1":"30 分貝有多大？",
@@ -690,7 +690,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/40-db/","wave":"P1","title":"40 分贝有多大？图书馆与冰箱噪音 - 分贝测试","h1":"40 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/40-db/","wave":"P1","title":"40 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"40 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "40 分贝听起来有多响？可以用图书馆背景声或冰箱运转声来理解，属于较轻的声音。夜间是否觉得吵，还要看声音是否持续、突然启停，以及距离和周围背景。","keywords":["40 分贝有多大", "图书馆多少分贝", "冰箱运转多少分贝", "卧室 40 分贝会不会吵"],"status":"deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/40-db/","wave":"P1","title":"40 分貝有多大？圖書館與冰箱噪音 - 分貝測試","h1":"40 分貝有多大？",
@@ -716,7 +716,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/45-55-db/","wave":"P1","title":"50 分贝有多大？45–55 分贝家庭环境声参考 - 分贝测试","h1":"50 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/45-55-db/","wave":"P1","title":"45–55 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"45–55 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "50 分贝有多大？50 分贝左右，可用普通家庭的室内背景声建立印象。本页保留 45–55 dB 参考范围；是否影响睡觉，还要看声音是否持续、突然启停和周围背景。","keywords":["50 分贝有多大", "50分贝的声音有多大", "50 分贝算吵吗", "50 分贝会影响睡觉吗", "45–55 分贝有多大", "普通家庭环境多少分贝"],"status":"deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/45-55-db/","wave":"P1","title":"50 分貝有多大？45–55 分貝家庭環境聲參考 - 分貝測試","h1":"50 分貝有多大？",
@@ -742,7 +742,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/45-65-db/","wave":"P1","title":"45–65 分贝有多大？洗碗机噪音 - 分贝测试","h1":"45–65 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/45-65-db/","wave":"P1","title":"45–65 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"45–65 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "45–65 分贝听起来有多响？这是洗碗机运行声的参考范围。进水、清洗和排水是不同阶段，比较时要先对齐程序和观察位置。","keywords":["45–65 分贝有多大", "洗碗机多少分贝", "洗碗机晚上开会吵吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/45-65-db/","wave":"P1","title":"45–65 分貝有多大？洗碗機噪音 - 分貝測試","h1":"45–65 分貝有多大？",
@@ -767,7 +767,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/51-66-db/","wave":"P1","title":"51–66 分贝有多大？干衣机噪音 - 分贝测试","h1":"51–66 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/51-66-db/","wave":"P1","title":"51–66 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"51–66 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "51–66 分贝听起来有多响？可以用干衣机的滚筒与风路运行声理解这组参考。比较两次运行时，负载和程序需要一起记录。","keywords":["51–66 分贝有多大", "干衣机多少分贝", "干衣机的声音忽大忽小，是怎么回事"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/51-66-db/","wave":"P1","title":"51–66 分貝有多大？乾衣機噪音 - 分貝測試","h1":"51–66 分貝有多大？",
@@ -792,7 +792,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/47-72-db/","wave":"P1","title":"47–72 分贝有多大？洗衣机与脱水噪音 - 分贝测试","h1":"47–72 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/47-72-db/","wave":"P1","title":"47–72 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"47–72 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "47–72 分贝听起来有多响？这组洗衣机参考跨越几个量级。洗涤和脱水要分开比较，程序、负载与安装状态都很重要。","keywords":["47–72 分贝有多大", "洗衣机多少分贝", "洗衣机脱水为什么比洗涤更吵"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/47-72-db/","wave":"P1","title":"47–72 分貝有多大？洗衣機與脫水噪音 - 分貝測試","h1":"47–72 分貝有多大？",
@@ -817,7 +817,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/47-69-db/","wave":"P1","title":"47–69 分贝有多大？电动剃须刀噪音 - 分贝测试","h1":"47–69 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/47-69-db/","wave":"P1","title":"47–69 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"47–69 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "47–69 分贝听起来有多响？这是电动剃须刀在一定距离下的运行声参考。它可以描述外部声音，却不能直接代表贴近头部使用时的耳部暴露。","keywords":["47–69 分贝有多大", "电动剃须刀多少分贝", "剃须刀靠近耳边，为什么听着特别响"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/47-69-db/","wave":"P1","title":"47–69 分貝有多大？電動刮鬍刀噪音 - 分貝測試","h1":"47–69 分貝有多大？",
@@ -842,7 +842,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/62-85-db/","wave":"P1","title":"62–85 分贝有多大？吸尘器噪音 - 分贝测试","h1":"62–85 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/62-85-db/","wave":"P1","title":"62–85 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"62–85 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "62–85 分贝听起来有多响？吸尘器的声音在房间里通常比较突出。这组范围较宽，档位、吸头和观察位置会改变比较结果。","keywords":["62–85 分贝有多大", "吸尘器多少分贝", "吸尘器开到最大档，会更吵吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/62-85-db/","wave":"P1","title":"62–85 分貝有多大？吸塵器噪音 - 分貝測試","h1":"62–85 分貝有多大？",
@@ -867,7 +867,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/80-db/","wave":"P1","title":"80 分贝有多大？门铃声 - 分贝测试","h1":"80 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/80-db/","wave":"P1","title":"80 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"80 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "80 分贝听起来有多响？门铃是短暂而突出的提示声。它的音量设置和你站的位置，会影响听到的声音。","keywords":["80 分贝有多大", "门铃多少分贝", "80 分贝的门铃会不会太响"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/80-db/","wave":"P1","title":"80 分貝有多大？門鈴聲 - 分貝測試","h1":"80 分貝有多大？",
@@ -892,7 +892,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/60-70-db/","wave":"P1","title":"60–70 分贝有多大？正常交谈声 - 分贝测试","h1":"60–70 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/60-70-db/","wave":"P1","title":"60–70 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"60–70 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "60–70 分贝听起来有多响？60 分贝可以先用日常交谈声来建立印象；正常交谈的资料参考为 60–70 dBA。说话距离、人数和房间背景都会影响读数，不能把每次交谈都固定为 60 或 70 分贝。","keywords":["60–70 分贝有多大", "60 分贝的噪音有多大", "正常交谈多少分贝", "正常聊天为什么有时会超过 70 分贝"],"status":"deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/60-70-db/","wave":"P1","title":"60–70 分貝有多大？一般交談聲 - 分貝測試","h1":"60–70 分貝有多大？",
@@ -918,7 +918,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/65-75-db/","wave":"P1","title":"65–75 分贝有多大？餐厅里的声音 - 分贝测试","h1":"65–75 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/65-75-db/","wave":"P1","title":"65–75 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"65–75 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "65–75 分贝听起来有多响？可以用较热闹餐厅里的整体环境声理解这组范围。人流、测点与室内声学条件需要放在一起看。","keywords":["65–75 分贝有多大", "嘈杂餐厅多少分贝", "餐厅里要提高嗓门说话，算吵吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/65-75-db/","wave":"P1","title":"65–75 分貝有多大？餐廳裡的聲音 - 分貝測試","h1":"65–75 分貝有多大？",
@@ -943,7 +943,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/70-75-db/","wave":"P1","title":"70–75 分贝有多大？高速公路车流声 - 分贝测试","h1":"70–75 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/70-75-db/","wave":"P1","title":"70–75 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"70–75 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "70–75 分贝听起来有多响？这是道路旁车流声的参考，距离是重要条件。路边观察和坐在车内，听到的声音并不是同一回事。","keywords":["70–75 分贝有多大", "高速公路车流多少分贝", "晚上车少了，为什么车声反而更明显"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/70-75-db/","wave":"P1","title":"70–75 分貝有多大？高速公路車流聲 - 分貝測試","h1":"70–75 分貝有多大？",
@@ -968,7 +968,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/80-110-db/","wave":"P1","title":"80–110 分贝有多大？摩托车与越野车噪音 - 分贝测试","h1":"80–110 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/80-110-db/","wave":"P1","title":"80–110 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"80–110 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "80–110 分贝听起来有多响？摩托车或越野车的声音会随负载和经过距离改变。这个较宽的范围，更适合连同车辆状态一起理解。","keywords":["80–110 分贝有多大", "摩托车或越野车多少分贝", "为什么摩托车的分贝范围这么宽"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/80-110-db/","wave":"P1","title":"80–110 分貝有多大？機車與越野車噪音 - 分貝測試","h1":"80–110 分貝有多大？",
@@ -993,7 +993,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/85-db/","wave":"P1","title":"85 分贝有多大？繁忙路段的车内声音 - 分贝测试","h1":"85 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/85-db/","wave":"P1","title":"85 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"85 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "85 分贝听起来有多响？可以用繁忙交通中的车内声音理解这个参考。车内位置、车窗状态和外部车流，都应作为观察条件记录。","keywords":["85 分贝有多大", "繁忙交通中的车内多少分贝", "车里测到 85 分贝，就说明车有问题吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/85-db/","wave":"P1","title":"85 分貝有多大？繁忙路段的車內聲音 - 分貝測試","h1":"85 分貝有多大？",
@@ -1018,7 +1018,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/105-db/","wave":"P1","title":"105 分贝有多大？汽车喇叭声 - 分贝测试","h1":"105 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/105-db/","wave":"P1","title":"105 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"105 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "105 分贝听起来有多响？汽车喇叭是突出的短时声音。这条参考带有五米测距，距离改变后，不能沿用同一个数值。","keywords":["105 分贝有多大", "汽车喇叭多少分贝", "为什么喇叭离远一点，就没那么刺耳"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/105-db/","wave":"P1","title":"105 分貝有多大？汽車喇叭聲 - 分貝測試","h1":"105 分貝有多大？",
@@ -1043,7 +1043,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/110-129-db/","wave":"P1","title":"110–129 分贝有多大？警笛声 - 分贝测试","h1":"110–129 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/110-129-db/","wave":"P1","title":"110–129 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"110–129 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "110–129 分贝听起来有多响？警笛接近、经过和远离时，声音会明显变化。一次经过的最高读数，不代表整段时间的环境声。","keywords":["110–129 分贝有多大", "警笛多少分贝", "警笛经过时，怎么让耳朵舒服一点"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/110-129-db/","wave":"P1","title":"110–129 分貝有多大？警笛聲 - 分貝測試","h1":"110–129 分貝有多大？",
@@ -1068,7 +1068,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/74-104-db/","wave":"P1","title":"74–104 分贝有多大？电影院噪音 - 分贝测试","h1":"74–104 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/74-104-db/","wave":"P1","title":"74–104 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"74–104 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "74–104 分贝听起来有多响？电影院里的声音会随影片片段和座位变化。这组范围包含不同播放情境，不能把一个强烈片段当成整场电影的平均水平。","keywords":["74–104 分贝有多大", "电影院多少分贝", "电影里突然一声巨响，就代表整场都很吵吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/74-104-db/","wave":"P1","title":"74–104 分貝有多大？電影院噪音 - 分貝測試","h1":"74–104 分貝有多大？",
@@ -1093,7 +1093,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/94-110-db/","wave":"P1","title":"94–110 分贝有多大？体育赛事与最大音量耳机 - 分贝测试","h1":"94–110 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/94-110-db/","wave":"P1","title":"94–110 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"94–110 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "94–110 分贝听起来有多响？体育赛事与最大音量耳机都出现在这组较强声音参考中。场馆环境和耳部暴露的位置不同，要分别理解。","keywords":["94–110 分贝有多大", "体育赛事多少分贝", "最大音量耳机多少分贝", "耳机一定要开到最大，才会到这个范围吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/94-110-db/","wave":"P1","title":"94–110 分貝有多大？體育賽事與最大音量耳機 - 分貝測試","h1":"94–110 分貝有多大？",
@@ -1118,7 +1118,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/95-115-db/","wave":"P1","title":"95–115 分贝有多大？摇滚演唱会与夜店 - 分贝测试","h1":"95–115 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/95-115-db/","wave":"P1","title":"95–115 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"95–115 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "95–115 分贝听起来有多响？摇滚音乐会和夜店的扩声可以帮助理解这组量级。扬声器距离、场地和节目都会影响实际听到的声音。","keywords":["95–115 分贝有多大", "摇滚音乐会或夜店多少分贝", "去音乐会，站哪里能少受点噪音"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/95-115-db/","wave":"P1","title":"95–115 分貝有多大？搖滾演唱會與夜店 - 分貝測試","h1":"95–115 分貝有多大？",
@@ -1143,7 +1143,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/140-160-db/","wave":"P1","title":"140–160 分贝有多大？烟花表演声 - 分贝测试","h1":"140–160 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/140-160-db/","wave":"P1","title":"140–160 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"140–160 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "140–160 分贝听起来有多响？烟花属于强烈、短促的冲击声参考。瞬间声响与整段平均声级是不同指标，查看时要分开。","keywords":["140–160 分贝有多大", "烟花表演多少分贝", "看烟花离远一点，真的有帮助吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/140-160-db/","wave":"P1","title":"140–160 分貝有多大？煙火表演聲 - 分貝測試","h1":"140–160 分貝有多大？",
@@ -1168,7 +1168,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/98-db/","wave":"P1","title":"98 分贝有多大？手持电钻声 - 分贝测试","h1":"98 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/98-db/","wave":"P1","title":"98 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"98 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "98 分贝听起来有多响？手持电钻是较强设备声的参考。空转与实际钻孔是不同工况，材料、负载和位置也会改变声音。","keywords":["98 分贝有多大", "手持电钻多少分贝", "电钻空转不太响，钻墙为什么突然很吵"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/98-db/","wave":"P1","title":"98 分貝有多大？手持電鑽聲 - 分貝測試","h1":"98 分貝有多大？",
@@ -1193,7 +1193,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/100-db/","wave":"P1","title":"100 分贝有多大？吹风机与雷声 - 分贝测试","h1":"100 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/100-db/","wave":"P1","title":"100 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"100 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "100 分贝听起来有多响？吹风机与雷声都出现在 100 这个数值上，但声音的持续方式与单位不同。它们适合帮助认识量级，不能直接当作等效声音。","keywords":["100 分贝有多大", "吹风机多少分贝", "雷声多少分贝", "吹风机和雷声都是 100 分贝，听感一样吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/100-db/","wave":"P1","title":"100 分貝有多大？吹風機與雷聲 - 分貝測試","h1":"100 分貝有多大？",
@@ -1218,7 +1218,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/108-db/","wave":"P1","title":"108 分贝有多大？链锯声 - 分贝测试","h1":"108 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/108-db/","wave":"P1","title":"108 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"108 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "108 分贝听起来有多响？链锯运行可以形成很突出的设备声。启动、空载和切割需要分别看，不能用一个参考值概括所有工况。","keywords":["108 分贝有多大", "链锯多少分贝", "链锯空转和锯木头，声音差在哪"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/108-db/","wave":"P1","title":"108 分貝有多大？鏈鋸聲 - 分貝測試","h1":"108 分貝有多大？",
@@ -1243,7 +1243,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/120-db/","wave":"P1","title":"120 分贝有多大？军用喷气飞机飞越声 - 分贝测试","h1":"120 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/120-db/","wave":"P1","title":"120 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"120 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "120 分贝听起来有多响？这条军用喷气飞机参考对应离地约一百米的飞越。高度、航迹和观察位置，是理解这种强声的重要条件。","keywords":["120 分贝有多大", "军用喷气飞机飞越多少分贝", "飞机飞得高，地面上就一定不响吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/120-db/","wave":"P1","title":"120 分貝有多大？軍用噴射機飛越聲 - 分貝測試","h1":"120 分貝有多大？",
@@ -1268,7 +1268,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/130-db/","wave":"P1","title":"130 分贝有多大？风镐与施工噪音 - 分贝测试","h1":"130 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/130-db/","wave":"P1","title":"130 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"130 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "130 分贝听起来有多响？风镐属于很强的施工作业声参考。施工点的位置、运行阶段与观察距离，都应连同读数一起记录。","keywords":["130 分贝有多大", "风镐多少分贝", "施工声断断续续，怎么记录才有用"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/130-db/","wave":"P1","title":"130 分貝有多大？風鎬與施工噪音 - 分貝測試","h1":"130 分貝有多大？",
@@ -1293,7 +1293,7 @@
       "priority": "P1",
       "parentId": "decibel-chart",
       "locales": {
-        "zh-CN": {"path":"/knowledge/decibel-chart/140-db/","wave":"P1","title":"140 分贝有多大？飞机起飞的声音 - 分贝测试","h1":"140 分贝有多大？",
+        "zh-CN": {"path":"/knowledge/decibel-chart/140-db/","wave":"P1","title":"140 分贝是什么概念？噪音有多大？相当于什么声音？ - 分贝测试","h1":"140 分贝是什么概念？噪音有多大？相当于什么声音？",
         "description": "140 分贝听起来有多响？飞机起飞是极强声音的参考场景。机场附近的外部观察与机舱内部不同，距离和位置尤其重要。","keywords":["140 分贝有多大", "飞机起飞多少分贝", "飞机起飞 140 分贝，机舱里也是这样吗"],"status":"implemented-not-deployed",
         "origin": "https://fenbeiceshi.com"},
         "zh-TW": {"path":"/zh-tw/knowledge/decibel-chart/140-db/","wave":"P1","title":"140 分貝有多大？飛機起飛的聲音 - 分貝測試","h1":"140 分貝有多大？",
