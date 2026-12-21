@@ -3,14 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { runInNewContext } from "node:vm";
-import {
-  contents,
-  href,
-  canonicalHref,
-  pagePath,
-  sitePages,
-  SITE_URL,
-} from "../src/lib/routing/pages.ts";
+import { contents, href, canonicalHref, sitePages } from "../src/lib/routing/pages.ts";
 import { text } from "../src/lib/content/types.ts";
 import { checkHomeKnowledge, checkKnowledgeDirectory } from "./export-checks/knowledge.ts";
 import { checkPracticalGuide } from "./export-checks/practical-guides.ts";
@@ -18,6 +11,7 @@ import { checkChartHealth } from "./export-checks/chart-health.ts";
 import { checkChartOverview } from "./export-checks/chart-overview.ts";
 import { checkDetailContext } from "./export-checks/detail-context.ts";
 import { checkPhoneAccuracy } from "./export-checks/phone-accuracy.ts";
+import { checkInternalLinks } from "./export-checks/internal-links.ts";
 import { escapeText } from "./export-checks/html.ts";
 import { checkPageMetadata } from "./export-checks/metadata.ts";
 import { soundReferences, soundSources } from "../src/lib/content/sound-references.ts";
@@ -167,7 +161,9 @@ for (const page of sitePages) {
       if (expectedSection)
         assert.ok(selected[0][1].includes(`href="${href(expectedSection, locale)}"`), path);
     }
-    const menuButton = html.match(/<button\b[^>]*aria-haspopup="dialog"[^>]*>/)?.[0];
+    const menuButton = html.match(
+      /<button\b(?=[^>]*aria-controls=)[^>]*aria-haspopup="dialog"[^>]*>/,
+    )?.[0];
     assert.ok(menuButton, `缺少移动菜单按钮：${path}`);
     assert.match(menuButton, /aria-expanded="false"/, `菜单应默认收起：${path}`);
     const menuId = menuButton.match(/aria-controls="([^"]+)"/)?.[1];
@@ -184,6 +180,21 @@ for (const page of sitePages) {
     const mobileControls = html.slice(mobileStart, menu.index);
     assert.match(mobileControls, /data-theme-switch=""/, `主题应与菜单按钮放在一起：${path}`);
     assert.ok(mobileControls.includes(menuButton), path);
+    const trigger = /<button\b[^>]*popoverTarget="alipay-red-packet"[^>]*>/gi;
+    if (locale === "zh-CN") {
+      const floating = html.match(/<\/header>([\s\S]*?)<main\b/)?.[1];
+      assert.ok(floating, path);
+      assert.equal(html.match(trigger)?.length, 1, `桌面和手机只共用一个悬浮入口：${path}`);
+      assert.match(floating.match(trigger)?.[0] ?? "", /aria-label="支付宝领大额红包"/, path);
+      assert.match(floating, /data-nosnippet=""/, path);
+      assert.equal(html.match(/id="alipay-red-packet" popover="auto"/g)?.length, 1, path);
+      assert.match(floating, /<img\b(?=[^>]*loading="lazy")[^>]*src="\/alipay-red-packet\.png"/);
+      assert.match(floating, /红包金额以支付宝活动页面为准/);
+      assert.match(floating, /长按保存图片，再用支付宝「扫一扫」从相册选取/);
+      assert.doesNotMatch(floating, /下载红包图|关闭红包码/);
+    } else {
+      assert.doesNotMatch(html, /alipay-red-packet\.png|支付宝领大额红包|领支付宝红包/);
+    }
     const themeButtons = [
       ...html.matchAll(/<button\b([^>]*data-theme-switch=""[^>]*)>([\s\S]*?)<\/button>/g),
     ];
@@ -650,35 +661,7 @@ for (const page of sitePages) {
     }
   }
 }
-let links = 0;
-const linkTargets = new Map(htmlByPath);
-const publishedPaths = new Set(
-  sitePages.flatMap((page) => siteLocales.map((locale) => pagePath(page.id, locale))),
-);
-for (const [path, html] of htmlByPath) {
-  for (const match of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
-    const target = match[1].replace(/&amp;/g, "&");
-    if (!target.startsWith("/") && !target.startsWith("#")) continue;
-    const url = new URL(target, SITE_URL + path);
-    assert.ok(publishedPaths.has(url.pathname), `内部链接未注册：${path} → ${target}`);
-    if (!linkTargets.has(url.pathname)) {
-      // 原生语言链接会进入新增语种，目标文件也须真实存在。
-      const targetHtml = await readFile(
-        resolve(activeSite.output, url.pathname.slice(1), "index.html"),
-        "utf8",
-      ).catch((cause) => {
-        throw new Error(`内部链接缺失：${path} → ${target}`, { cause });
-      });
-      linkTargets.set(url.pathname, targetHtml);
-    }
-    if (url.hash)
-      assert.ok(
-        linkTargets.get(url.pathname)?.includes(`id="${decodeURIComponent(url.hash.slice(1))}"`),
-        `锚点缺失：${path} → ${target}`,
-      );
-    links += 1;
-  }
-}
+const links = await checkInternalLinks(htmlByPath);
 const sitemap = await readFile(activeSite.output + "/sitemap.xml", "utf8");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]).sort();
 const expected = sitePages

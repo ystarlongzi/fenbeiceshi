@@ -268,7 +268,7 @@ export const guides: SiteContent[] = [
     id: "privacy",
     slug: "privacy",
     kind: "trust",
-    updated: "2026-10-27",
+    updated: activeSite.primaryLocale === "zh-CN" ? "2026-12-22" : "2026-10-27",
     title: t(
       "隐私说明：麦克风和录音会上传吗？",
       "Privacy: Does the Meter Upload My Audio?",
@@ -348,9 +348,9 @@ export const guides: SiteContent[] = [
         title: t("页面请求与统计", "Page requests and analytics", "頁面請求與統計"),
         paragraphs: [
           t(
-            "打开网站需要页面和资源请求。托管服务会处理提供网页所需的连接信息与访问日志。本站没有广告、用户账户或云端记录服务。",
+            "打开网站需要页面和资源请求。托管服务会处理提供网页所需的连接信息与访问日志。本站不提供用户账户或云端记录服务。简体中文页面提供支付宝红包悬浮入口。邀请图片由本站提供，查看或保存时不会连接支付宝。扫码后，活动在支付宝内进行，邀请人可能获得奖励。",
             "Opening this site involves page and asset requests. Hosting services process connection data and access logs needed to serve pages. This tool has no ads, accounts or cloud records.",
-            "開啟網站需要頁面和資源請求。託管服務會處理提供網頁所需的連線資訊與瀏覽日誌。本站沒有廣告、使用者帳號或雲端記錄服務。",
+            "開啟網站需要頁面和資源請求。託管服務會處理提供網頁所需的連線資訊與瀏覽日誌。本站不提供使用者帳號或雲端記錄服務。只有簡體中文頁面提供支付寶紅包浮動按鈕。邀請圖片由本站提供，檢視或儲存時不會連線至支付寶。掃碼後，活動在支付寶內進行，邀請人可能獲得獎勵。",
           ),
           t(
             "统计开启时，Google Analytics 4 会接收不含查询参数和锚点的页面地址、页面标题、语言、来源及浏览器和设备技术信息。Google 使用第一方 Cookie 统计访问，数据可能在你所在国家或地区以外处理。fenbeiceshi.com 同时使用百度统计，通过 Cookie 统计页面访问、来源及浏览器和设备技术信息，不启用点击和表单内容的自动采集。音频、录音、测量读数、报告备注及测量设备标识不会发送给统计服务。",

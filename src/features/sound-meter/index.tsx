@@ -133,7 +133,7 @@ export function SoundMeter({ locale }: { locale: Locale }) {
                   ? copy.adjustedHint
                   : copy.genericHint}
           </p>
-          <div className={styles.controls}>
+          <div className={styles.controls} id="measure-controls">
             {busy ? (
               <button
                 type="button"

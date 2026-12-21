@@ -3,12 +3,12 @@ import { spawnSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { createManifest, manifestName } from "../deploy/indexnow/manifest.mjs";
 
-const verificationFile = "google024d40e8849b7703.html";
-assert.deepEqual(
-  await readFile(`out/${verificationFile}`),
-  await readFile(`public/${verificationFile}`),
-);
-await assert.rejects(readFile(`out-soundmetergo/${verificationFile}`), { code: "ENOENT" });
+for (const file of ["google024d40e8849b7703.html", "alipay-red-packet.png"]) {
+  assert.deepEqual(await readFile(`out/${file}`), await readFile(`public/${file}`));
+  await assert.rejects(readFile(`out-soundmetergo/${file}`), { code: "ENOENT" });
+}
+
+assert.doesNotMatch(await readFile("out/privacy/index.html", "utf8"), /本站没有广告/);
 
 for (const target of ["fenbeiceshi", "soundmetergo"]) {
   const directory = target === "fenbeiceshi" ? "out" : "out-soundmetergo";

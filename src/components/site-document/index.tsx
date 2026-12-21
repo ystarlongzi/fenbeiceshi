@@ -8,6 +8,7 @@ import { LanguageScript } from "../language-switch/language-script";
 import { ThemeSwitch } from "../theme-switch";
 import { ThemeScript } from "../theme-switch/theme-script";
 import { SiteNavigation } from "./site-navigation";
+import { AlipayRedPacket } from "./alipay-red-packet";
 import { contents, href, pagePath, sitePages } from "@/lib/routing/pages";
 import type { Locale } from "@/features/sound-meter/types";
 import styles from "./index.module.css";
@@ -104,6 +105,7 @@ export async function SiteDocument({ children, locale }: { children: ReactNode; 
               />
             </div>
           </header>
+          {locale === "zh-CN" ? <AlipayRedPacket /> : null}
           {hasAnalytics ? (
             <div id="analytics" className={styles.analyticsAnchor}>
               <SiteAnalytics

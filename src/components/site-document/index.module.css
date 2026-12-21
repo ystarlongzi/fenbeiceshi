@@ -169,3 +169,9 @@
     padding-inline: 14px;
   }
 }
+/* 桌面侧边留白不足时给悬浮入口留出 112px，避免压住测量设置。 */
+@media (min-width: 761px) and (max-width: 1400px) {
+  .content:lang(zh-CN) {
+    padding-right: clamp(32px, 112px - (100vw - 1240px) / 2, 112px);
+  }
+}

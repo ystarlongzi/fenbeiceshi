@@ -1,0 +1,461 @@
+.promo {
+  --packet-right: max(16px, env(safe-area-inset-right));
+  --packet-width: 80px;
+  --packet-red: #ce2418;
+  position: fixed;
+  z-index: 11;
+  top: 50%;
+  right: var(--packet-right);
+  transform: translateY(-50%);
+}
+:global([data-theme="dark"]) .promo {
+  --packet-red: #ff9384;
+}
+
+.toggle {
+  --packet-start: 800ms;
+  --packet-greeting: 5s var(--packet-start) infinite;
+  position: relative;
+  display: block;
+  width: var(--packet-width);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+}
+
+.toggle::before {
+  content: "";
+  position: absolute;
+  inset: auto 6px -14px;
+  height: 12px;
+  pointer-events: none;
+  background: radial-gradient(ellipse closest-side, rgba(102, 42, 12, 0.35), transparent);
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 4px 9px;
+  border: 1px solid #ffbf70;
+  border-radius: inherit;
+  background: linear-gradient(#ffebbd, #fff9f2);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.85),
+    0 3px 0 #f3a354,
+    0 6px 12px rgba(100, 45, 14, 0.16),
+    0 12px 24px rgba(214, 59, 14, 0.2);
+}
+
+.toggle:hover .card,
+.promo:has(.panel:popover-open) .toggle .card {
+  background: linear-gradient(#ffe4aa, #fff6e8);
+}
+
+.icon,
+.icon svg {
+  display: block;
+}
+
+.action {
+  width: 100%;
+  padding: 4px 0;
+  border-radius: 999px;
+  background: linear-gradient(#e53624, #cc1c16);
+  box-shadow: 0 2px 5px rgba(205, 35, 18, 0.2);
+  color: #fff;
+  font-size: var(--font-size-caption);
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 只移动卡片，点击区域和扫码弹窗保持固定。展开时停在当前位置。 */
+  .toggle {
+    --packet-float: 1.25s ease-in-out infinite alternate;
+  }
+  .card {
+    animation: packet-float var(--packet-float);
+  }
+  .toggle::before {
+    animation: packet-shadow var(--packet-float);
+  }
+
+  .promo:has(.panel:popover-open) .toggle .card,
+  .promo:has(.panel:popover-open) .toggle::before {
+    animation-play-state: paused;
+  }
+
+  .action {
+    position: relative;
+    overflow: hidden;
+    transition: transform 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .promo:not(:has(.panel:popover-open)) .toggle .action::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgba(255, 238, 165, 0.4) 50%,
+      transparent 70%
+    );
+    animation: packet-shine var(--packet-greeting) linear both;
+  }
+
+  .toggle:hover .action {
+    transform: translateY(-1px);
+  }
+  .toggle:active .action {
+    transform: scale(0.96);
+  }
+}
+
+@keyframes packet-float {
+  to {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes packet-shadow {
+  to {
+    transform: scaleX(0.7);
+    opacity: 0.35;
+  }
+}
+
+@keyframes packet-shine {
+  0%,
+  22% {
+    transform: translateX(-100%);
+  }
+  33%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .icon svg {
+    overflow: visible;
+  }
+  .icon {
+    pointer-events: none;
+    transform-origin: 50% 96%;
+    animation: packet-hop var(--packet-greeting) ease-in-out;
+  }
+  .goose {
+    transform-origin: 32px 28px;
+    animation: goose-peek var(--packet-greeting) ease-in-out;
+    transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .wing {
+    transform-origin: 40px 28px;
+    animation: goose-wave var(--packet-greeting) ease-in-out;
+  }
+  .eye,
+  .spark {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .eye {
+    animation: goose-blink var(--packet-greeting) ease-in-out;
+  }
+  .spark {
+    animation: packet-twinkle var(--packet-greeting) ease-in-out;
+  }
+  .spark + .spark {
+    animation-delay: calc(var(--packet-start) + 80ms);
+  }
+
+  .promo:has(.panel:popover-open) .toggle .icon,
+  .promo:has(.panel:popover-open) .toggle .icon * {
+    animation: none;
+  }
+  .promo:has(.panel:popover-open) .toggle .goose {
+    transform: translateY(-2px) rotate(-9deg);
+  }
+}
+
+/* 先蓄力再跳起，落地时翅膀继续挥动，留出停顿让视线回到正文。 */
+@keyframes packet-hop {
+  0%,
+  15%,
+  100% {
+    transform: none;
+  }
+  3% {
+    transform: scale(1.05, 0.93);
+  }
+  7% {
+    transform: translateY(-4px) rotate(-5deg);
+  }
+  11% {
+    transform: scale(1.03, 0.96) rotate(3deg);
+  }
+}
+
+@keyframes goose-peek {
+  0%,
+  27%,
+  100% {
+    transform: none;
+  }
+  3% {
+    transform: translateY(4px) rotate(8deg);
+  }
+  8%,
+  20% {
+    transform: translateY(-4px) rotate(-10deg);
+  }
+  14% {
+    transform: translateY(-2px) rotate(-4deg);
+  }
+}
+
+@keyframes goose-wave {
+  0%,
+  6%,
+  25%,
+  100% {
+    transform: none;
+  }
+  11%,
+  20% {
+    transform: translate(4px, -2px) rotate(-76deg) scaleX(1.8);
+  }
+  15.5% {
+    transform: translate(3px, -2px) rotate(-25deg) scaleX(1.7);
+  }
+}
+
+@keyframes goose-blink {
+  0%,
+  15%,
+  18%,
+  100% {
+    transform: none;
+  }
+  16.5% {
+    transform: scale(1.4, 0.28);
+  }
+}
+
+@keyframes packet-twinkle {
+  0%,
+  18%,
+  100% {
+    transform: none;
+  }
+  5% {
+    transform: scale(0.4) rotate(-25deg);
+  }
+  11% {
+    transform: scale(1.35) rotate(15deg);
+  }
+}
+
+.panel {
+  --panel-width: 352px;
+  position: fixed;
+  inset: 50% calc(var(--packet-right) + var(--packet-width) + 14px) auto auto;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: min(var(--panel-width), 100vw - 24px);
+  max-height: calc(100dvh - 32px);
+  margin: 0;
+  padding: 12px;
+  overflow: visible;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow:
+    0 30px 60px -10px rgba(28, 65, 38, 0.23),
+    0 12px 24px var(--shadow);
+  text-align: center;
+  transform: translateY(-50%);
+}
+.panel:popover-open {
+  display: flex;
+}
+
+/* 鼠标从入口跨过间隙移到二维码时保持展开。 */
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 -18px 0 auto;
+  width: 18px;
+}
+
+.panel::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -7px;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 2px 0;
+  font-size: 1.0625rem;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+.panel strong {
+  color: var(--packet-red);
+  font-weight: 700;
+}
+.panel p {
+  margin: 0;
+  color: var(--text-body);
+  font-size: var(--font-size-caption);
+  line-height: 1.6;
+}
+.instructions {
+  display: none;
+}
+.panel .error {
+  padding-block: 24px;
+  font-size: var(--font-size-ui);
+}
+
+.poster {
+  display: flex;
+  width: 100%;
+  min-height: 0;
+}
+
+.poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 码位于原图高度的 71.2% 处，桌面聚焦红包，触屏保留原图供长按保存。 */
+@media (min-width: 761px) and (pointer: fine) {
+  .panel {
+    --panel-width: 306px;
+  }
+  .poster {
+    position: relative;
+    flex-shrink: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .poster img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 136%;
+    max-width: none;
+    transform: translate(-50%, -71.2%);
+  }
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  .desktop {
+    display: none;
+  }
+  .instructions {
+    display: block;
+  }
+}
+
+@media (max-width: 760px) {
+  .promo {
+    --packet-width: 72px;
+    --packet-right: max(12px, env(safe-area-inset-right));
+    --packet-bottom: calc(18px + env(safe-area-inset-bottom));
+    --packet-top: calc(83px + env(safe-area-inset-top));
+    top: auto;
+    bottom: var(--packet-bottom);
+    transform: none;
+  }
+  .card {
+    padding: 8px 3px;
+  }
+
+  .panel {
+    inset: auto var(--packet-right) calc(var(--packet-bottom) + 106px) auto;
+    max-height: calc(100dvh - var(--packet-bottom) - 118px - env(safe-area-inset-top));
+    transform: none;
+  }
+
+  .promo[data-placement="hidden"] {
+    display: none;
+  }
+  .promo[data-placement="top"] {
+    top: var(--packet-top);
+    bottom: auto;
+  }
+
+  .promo[data-placement="top"] .panel {
+    top: calc(var(--packet-top) + 106px);
+    bottom: auto;
+    max-height: calc(100dvh - var(--packet-top) - 118px - env(safe-area-inset-bottom));
+  }
+
+  .panel::before {
+    inset: auto 0 -16px;
+    width: 100%;
+    height: 16px;
+  }
+  .promo[data-placement="top"] .panel::before {
+    inset: -16px 0 auto;
+  }
+  .panel::after {
+    display: none;
+  }
+}
+
+@media (440px <= width <= 760px) and (max-height: 580px) {
+  .promo .panel,
+  .promo[data-placement="top"] .panel {
+    inset: 50% calc(var(--packet-right) + var(--packet-width) + 8px) auto auto;
+    transform: translateY(-50%);
+    width: min(var(--panel-width), 100vw - 106px);
+    max-height: calc(100dvh - 24px);
+  }
+  .promo .panel::before,
+  .promo[data-placement="top"] .panel::before {
+    inset: 0 -12px 0 auto;
+    width: 12px;
+    height: 100%;
+  }
+}
+
+@media print {
+  .promo {
+    display: none;
+  }
+}
+@supports not selector(:popover-open) {
+  .promo {
+    display: none;
+  }
+}
+:global(body:has(dialog[open], [aria-modal="true"])) .promo {
+  display: none;
+}
